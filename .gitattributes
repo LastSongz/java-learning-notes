@@ -1,0 +1,2 @@
+# Keep resume PDFs byte-for-byte identical across Windows checkouts.
+/*.pdf binary
